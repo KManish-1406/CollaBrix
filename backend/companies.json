@@ -1,0 +1,1727 @@
+[
+    {
+        "name": "NexaTech",
+        "logo": "\ud83d\udd35",
+        "industry": "SaaS / AI",
+        "id": 1,
+        "revenue": "$126M",
+        "location": "New York, NY",
+        "stack": [
+            "Python",
+            "R",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2016,
+        "employees": 665,
+        "growth": "+22%",
+        "contact": {
+            "email": "partnerships@nexatech.com",
+            "phone": "+1 (975) 250-6001",
+            "website": "www.nexatech.com"
+        },
+        "projects": [
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            },
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            },
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            }
+        ]
+    },
+    {
+        "name": "GreenBridge",
+        "logo": "\ud83d\udfe2",
+        "industry": "CleanTech",
+        "id": 2,
+        "revenue": "$247M",
+        "location": "Washington, DC",
+        "stack": [
+            "Python",
+            "Julia",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2015,
+        "employees": 951,
+        "growth": "+43%",
+        "contact": {
+            "email": "partnerships@greenbridge.com",
+            "phone": "+1 (286) 600-1952",
+            "website": "www.greenbridge.com"
+        },
+        "projects": [
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            },
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            },
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            }
+        ]
+    },
+    {
+        "name": "PulseAnalytics",
+        "logo": "\ud83d\udfe3",
+        "industry": "Data Analytics",
+        "id": 3,
+        "revenue": "$53M",
+        "location": "Austin, TX",
+        "stack": [
+            "Vue",
+            "Python",
+            "AWS"
+        ],
+        "size": "Mid",
+        "founded": 2012,
+        "employees": 111,
+        "growth": "+59%",
+        "contact": {
+            "email": "partnerships@pulseanalytics.com",
+            "phone": "+1 (972) 776-4691",
+            "website": "www.pulseanalytics.com"
+        },
+        "projects": [
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            },
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            }
+        ]
+    },
+    {
+        "name": "OmniRetail",
+        "logo": "\ud83d\udfe0",
+        "industry": "E-Commerce",
+        "id": 4,
+        "revenue": "$27M",
+        "location": "San Francisco, CA",
+        "stack": [
+            "React",
+            "C++",
+            "Azure"
+        ],
+        "size": "Small",
+        "founded": 2013,
+        "employees": 100,
+        "growth": "+20%",
+        "contact": {
+            "email": "partnerships@omniretail.com",
+            "phone": "+1 (209) 556-1029",
+            "website": "www.omniretail.com"
+        },
+        "projects": [
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            },
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "HealthCore AI",
+        "logo": "\ud83d\udd34",
+        "industry": "HealthTech",
+        "id": 5,
+        "revenue": "$122M",
+        "location": "San Francisco, CA",
+        "stack": [
+            "React",
+            "Node",
+            "Vercel"
+        ],
+        "size": "Large",
+        "founded": 2022,
+        "employees": 835,
+        "growth": "+134%",
+        "contact": {
+            "email": "partnerships@healthcoreai.com",
+            "phone": "+1 (910) 537-6214",
+            "website": "www.healthcoreai.com"
+        },
+        "projects": [
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            },
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            }
+        ]
+    },
+    {
+        "name": "FinWave",
+        "logo": "\ud83d\udfe1",
+        "industry": "FinTech",
+        "id": 6,
+        "revenue": "$234M",
+        "location": "Los Angeles, CA",
+        "stack": [
+            "Python",
+            "R",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2015,
+        "employees": 792,
+        "growth": "+129%",
+        "contact": {
+            "email": "partnerships@finwave.com",
+            "phone": "+1 (411) 501-2959",
+            "website": "www.finwave.com"
+        },
+        "projects": [
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "CloudMesh",
+        "logo": "\u26aa",
+        "industry": "Cloud Infra",
+        "id": 7,
+        "revenue": "$221M",
+        "location": "Dallas, TX",
+        "stack": [
+            "React",
+            "Python",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2020,
+        "employees": 506,
+        "growth": "+54%",
+        "contact": {
+            "email": "partnerships@cloudmesh.com",
+            "phone": "+1 (363) 265-4345",
+            "website": "www.cloudmesh.com"
+        },
+        "projects": [
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            },
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "EduSpark",
+        "logo": "\ud83d\udfe4",
+        "industry": "EdTech",
+        "id": 8,
+        "revenue": "$236M",
+        "location": "New York, NY",
+        "stack": [
+            "React",
+            "Python",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2015,
+        "employees": 627,
+        "growth": "+52%",
+        "contact": {
+            "email": "partnerships@eduspark.com",
+            "phone": "+1 (752) 353-5116",
+            "website": "www.eduspark.com"
+        },
+        "projects": [
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            }
+        ]
+    },
+    {
+        "name": "LogiPath",
+        "logo": "\ud83d\udd37",
+        "industry": "Logistics Tech",
+        "id": 9,
+        "revenue": "$19M",
+        "location": "Nashville, TN",
+        "stack": [
+            "React",
+            "Node",
+            "Vercel"
+        ],
+        "size": "Small",
+        "founded": 2012,
+        "employees": 49,
+        "growth": "+114%",
+        "contact": {
+            "email": "partnerships@logipath.com",
+            "phone": "+1 (834) 559-1607",
+            "website": "www.logipath.com"
+        },
+        "projects": [
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            }
+        ]
+    },
+    {
+        "name": "SecureLayer",
+        "logo": "\ud83d\udd36",
+        "industry": "Cybersecurity",
+        "id": 10,
+        "revenue": "$160M",
+        "location": "Dallas, TX",
+        "stack": [
+            "Vue",
+            "PHP",
+            "DigitalOcean"
+        ],
+        "size": "Large",
+        "founded": 2014,
+        "employees": 829,
+        "growth": "+112%",
+        "contact": {
+            "email": "partnerships@securelayer.com",
+            "phone": "+1 (715) 114-8262",
+            "website": "www.securelayer.com"
+        },
+        "projects": [
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            },
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            }
+        ]
+    },
+    {
+        "name": "BioVantage",
+        "logo": "\ud83d\udc9a",
+        "industry": "BioTech",
+        "id": 11,
+        "revenue": "$127M",
+        "location": "Detroit, MI",
+        "stack": [
+            "React",
+            "Python",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2018,
+        "employees": 348,
+        "growth": "+22%",
+        "contact": {
+            "email": "partnerships@biovantage.com",
+            "phone": "+1 (970) 120-6941",
+            "website": "www.biovantage.com"
+        },
+        "projects": [
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            }
+        ]
+    },
+    {
+        "name": "MediaForge",
+        "logo": "\ud83d\udc9c",
+        "industry": "MediaTech",
+        "id": 12,
+        "revenue": "$114M",
+        "location": "Detroit, MI",
+        "stack": [
+            "Next.js",
+            "Node",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2014,
+        "employees": 599,
+        "growth": "+24%",
+        "contact": {
+            "email": "partnerships@mediaforge.com",
+            "phone": "+1 (673) 474-2444",
+            "website": "www.mediaforge.com"
+        },
+        "projects": [
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            }
+        ]
+    },
+    {
+        "name": "TerraFlow",
+        "logo": "\ud83c\udf3f",
+        "industry": "AgriTech",
+        "id": 13,
+        "revenue": "$223M",
+        "location": "Chicago, IL",
+        "stack": [
+            "Vue",
+            "Python",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2018,
+        "employees": 656,
+        "growth": "+13%",
+        "contact": {
+            "email": "partnerships@terraflow.com",
+            "phone": "+1 (614) 237-3213",
+            "website": "www.terraflow.com"
+        },
+        "projects": [
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            }
+        ]
+    },
+    {
+        "name": "AutoMind",
+        "logo": "\ud83d\ude97",
+        "industry": "AutoTech / AI",
+        "id": 14,
+        "revenue": "$214M",
+        "location": "Dallas, TX",
+        "stack": [
+            "Python",
+            "Julia",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2018,
+        "employees": 933,
+        "growth": "+133%",
+        "contact": {
+            "email": "partnerships@automind.com",
+            "phone": "+1 (671) 997-8959",
+            "website": "www.automind.com"
+        },
+        "projects": [
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            }
+        ]
+    },
+    {
+        "name": "Quantifi",
+        "logo": "\ud83d\udcca",
+        "industry": "FinTech",
+        "id": 15,
+        "revenue": "$232M",
+        "location": "Phoenix, AZ",
+        "stack": [
+            "React",
+            "Node",
+            "Vercel"
+        ],
+        "size": "Large",
+        "founded": 2014,
+        "employees": 851,
+        "growth": "+54%",
+        "contact": {
+            "email": "partnerships@quantifi.com",
+            "phone": "+1 (824) 624-1222",
+            "website": "www.quantifi.com"
+        },
+        "projects": [
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            },
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            }
+        ]
+    },
+    {
+        "name": "TravelMesh",
+        "logo": "\u2708\ufe0f",
+        "industry": "TravelTech",
+        "id": 16,
+        "revenue": "$138M",
+        "location": "Detroit, MI",
+        "stack": [
+            "Next.js",
+            "Node",
+            "GCP"
+        ],
+        "size": "Large",
+        "founded": 2021,
+        "employees": 602,
+        "growth": "+59%",
+        "contact": {
+            "email": "partnerships@travelmesh.com",
+            "phone": "+1 (511) 287-8519",
+            "website": "www.travelmesh.com"
+        },
+        "projects": [
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            },
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            }
+        ]
+    },
+    {
+        "name": "PropVision",
+        "logo": "\ud83c\udfe0",
+        "industry": "PropTech",
+        "id": 17,
+        "revenue": "$61M",
+        "location": "San Diego, CA",
+        "stack": [
+            "Vue",
+            "Python",
+            "AWS"
+        ],
+        "size": "Mid",
+        "founded": 2016,
+        "employees": 117,
+        "growth": "+25%",
+        "contact": {
+            "email": "partnerships@propvision.com",
+            "phone": "+1 (990) 394-8157",
+            "website": "www.propvision.com"
+        },
+        "projects": [
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "AIWorkforce",
+        "logo": "\ud83e\udd16",
+        "industry": "HR Tech / AI",
+        "id": 18,
+        "revenue": "$111M",
+        "location": "Detroit, MI",
+        "stack": [
+            "Vue",
+            "PHP",
+            "DigitalOcean"
+        ],
+        "size": "Large",
+        "founded": 2017,
+        "employees": 780,
+        "growth": "+112%",
+        "contact": {
+            "email": "partnerships@aiworkforce.com",
+            "phone": "+1 (382) 144-6448",
+            "website": "www.aiworkforce.com"
+        },
+        "projects": [
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "DataSentinel",
+        "logo": "\ud83d\udd12",
+        "industry": "Data Privacy",
+        "id": 19,
+        "revenue": "$13M",
+        "location": "Boston, MA",
+        "stack": [
+            "React",
+            "Scala",
+            "GCP"
+        ],
+        "size": "Small",
+        "founded": 2015,
+        "employees": 39,
+        "growth": "+20%",
+        "contact": {
+            "email": "partnerships@datasentinel.com",
+            "phone": "+1 (319) 962-8975",
+            "website": "www.datasentinel.com"
+        },
+        "projects": [
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "NanoFab",
+        "logo": "\u2697\ufe0f",
+        "industry": "DeepTech",
+        "id": 20,
+        "revenue": "$156M",
+        "location": "Dallas, TX",
+        "stack": [
+            "React",
+            "Scala",
+            "GCP"
+        ],
+        "size": "Large",
+        "founded": 2012,
+        "employees": 934,
+        "growth": "+63%",
+        "contact": {
+            "email": "partnerships@nanofab.com",
+            "phone": "+1 (247) 109-1109",
+            "website": "www.nanofab.com"
+        },
+        "projects": [
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            }
+        ]
+    },
+    {
+        "name": "HorizonLabs",
+        "logo": "\ud83d\udd37",
+        "industry": "Manufacturing Tech",
+        "id": 21,
+        "revenue": "$231M",
+        "location": "Chicago, IL",
+        "stack": [
+            "Next.js",
+            "Node",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2017,
+        "employees": 310,
+        "growth": "+64%",
+        "contact": {
+            "email": "partnerships@horizonlabs.com",
+            "phone": "+1 (397) 131-4096",
+            "website": "www.horizonlabs.com"
+        },
+        "projects": [
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            }
+        ]
+    },
+    {
+        "name": "VanguardSystems",
+        "logo": "\ud83d\udfe3",
+        "industry": "Cloud Infra",
+        "id": 22,
+        "revenue": "$18M",
+        "location": "Phoenix, AZ",
+        "stack": [
+            "Vue",
+            "Go",
+            "GCP"
+        ],
+        "size": "Small",
+        "founded": 2018,
+        "employees": 78,
+        "growth": "+12%",
+        "contact": {
+            "email": "partnerships@vanguardsystems.com",
+            "phone": "+1 (774) 847-4299",
+            "website": "www.vanguardsystems.com"
+        },
+        "projects": [
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "CoreGroup",
+        "logo": "\ud83d\udd36",
+        "industry": "Logistics Tech",
+        "id": 23,
+        "revenue": "$131M",
+        "location": "San Diego, CA",
+        "stack": [
+            "Python",
+            "Julia",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2021,
+        "employees": 680,
+        "growth": "+127%",
+        "contact": {
+            "email": "partnerships@coregroup.com",
+            "phone": "+1 (982) 519-5945",
+            "website": "www.coregroup.com"
+        },
+        "projects": [
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            },
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "CoreTechnologies",
+        "logo": "\ud83d\udcca",
+        "industry": "SaaS / AI",
+        "id": 24,
+        "revenue": "$11M",
+        "location": "Washington, DC",
+        "stack": [
+            "Vue",
+            "PHP",
+            "DigitalOcean"
+        ],
+        "size": "Small",
+        "founded": 2019,
+        "employees": 79,
+        "growth": "+17%",
+        "contact": {
+            "email": "partnerships@coretechnologies.com",
+            "phone": "+1 (385) 990-9704",
+            "website": "www.coretechnologies.com"
+        },
+        "projects": [
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            },
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "QuantumGroup",
+        "logo": "\ud83d\udd37",
+        "industry": "MediaTech",
+        "id": 25,
+        "revenue": "$170M",
+        "location": "San Francisco, CA",
+        "stack": [
+            "Vue",
+            "Python",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2019,
+        "employees": 474,
+        "growth": "+93%",
+        "contact": {
+            "email": "partnerships@quantumgroup.com",
+            "phone": "+1 (517) 101-8586",
+            "website": "www.quantumgroup.com"
+        },
+        "projects": [
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            },
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            }
+        ]
+    },
+    {
+        "name": "QuantumGroup",
+        "logo": "\ud83d\udfe4",
+        "industry": "TravelTech",
+        "id": 26,
+        "revenue": "$177M",
+        "location": "Phoenix, AZ",
+        "stack": [
+            "React",
+            "Java",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2020,
+        "employees": 720,
+        "growth": "+49%",
+        "contact": {
+            "email": "partnerships@quantumgroup.com",
+            "phone": "+1 (767) 188-8100",
+            "website": "www.quantumgroup.com"
+        },
+        "projects": [
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            },
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            }
+        ]
+    },
+    {
+        "name": "PrimeSystems",
+        "logo": "\u2697\ufe0f",
+        "industry": "Manufacturing Tech",
+        "id": 27,
+        "revenue": "$34M",
+        "location": "Chicago, IL",
+        "stack": [
+            "React",
+            "Python",
+            "AWS"
+        ],
+        "size": "Mid",
+        "founded": 2016,
+        "employees": 180,
+        "growth": "+111%",
+        "contact": {
+            "email": "partnerships@primesystems.com",
+            "phone": "+1 (918) 509-4768",
+            "website": "www.primesystems.com"
+        },
+        "projects": [
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            }
+        ]
+    },
+    {
+        "name": "VanguardPartners",
+        "logo": "\ud83d\udd34",
+        "industry": "MediaTech",
+        "id": 28,
+        "revenue": "$247M",
+        "location": "Dallas, TX",
+        "stack": [
+            "React",
+            "Scala",
+            "GCP"
+        ],
+        "size": "Large",
+        "founded": 2012,
+        "employees": 309,
+        "growth": "+148%",
+        "contact": {
+            "email": "partnerships@vanguardpartners.com",
+            "phone": "+1 (896) 478-2682",
+            "website": "www.vanguardpartners.com"
+        },
+        "projects": [
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            }
+        ]
+    },
+    {
+        "name": "NovaSystems",
+        "logo": "\u26aa",
+        "industry": "Cybersecurity",
+        "id": 29,
+        "revenue": "$250M",
+        "location": "Boston, MA",
+        "stack": [
+            "Python",
+            "R",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2017,
+        "employees": 553,
+        "growth": "+78%",
+        "contact": {
+            "email": "partnerships@novasystems.com",
+            "phone": "+1 (741) 201-3438",
+            "website": "www.novasystems.com"
+        },
+        "projects": [
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "VanguardGroup",
+        "logo": "\ud83d\udd37",
+        "industry": "E-Commerce",
+        "id": 30,
+        "revenue": "$41M",
+        "location": "Austin, TX",
+        "stack": [
+            "Vue",
+            "PHP",
+            "DigitalOcean"
+        ],
+        "size": "Mid",
+        "founded": 2021,
+        "employees": 256,
+        "growth": "+25%",
+        "contact": {
+            "email": "partnerships@vanguardgroup.com",
+            "phone": "+1 (811) 435-7113",
+            "website": "www.vanguardgroup.com"
+        },
+        "projects": [
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            },
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            }
+        ]
+    },
+    {
+        "name": "ApexTechnologies",
+        "logo": "\ud83c\udfe0",
+        "industry": "Data Privacy",
+        "id": 31,
+        "revenue": "$39M",
+        "location": "Detroit, MI",
+        "stack": [
+            "Vue",
+            "Python",
+            "AWS"
+        ],
+        "size": "Mid",
+        "founded": 2018,
+        "employees": 290,
+        "growth": "+115%",
+        "contact": {
+            "email": "partnerships@apextechnologies.com",
+            "phone": "+1 (900) 549-9026",
+            "website": "www.apextechnologies.com"
+        },
+        "projects": [
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "ZenithGroup",
+        "logo": "\ud83d\udfe2",
+        "industry": "TravelTech",
+        "id": 32,
+        "revenue": "$69M",
+        "location": "Los Angeles, CA",
+        "stack": [
+            "Python",
+            "Julia",
+            "AWS"
+        ],
+        "size": "Mid",
+        "founded": 2021,
+        "employees": 167,
+        "growth": "+37%",
+        "contact": {
+            "email": "partnerships@zenithgroup.com",
+            "phone": "+1 (756) 894-8856",
+            "website": "www.zenithgroup.com"
+        },
+        "projects": [
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            },
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            }
+        ]
+    },
+    {
+        "name": "HorizonDynamics",
+        "logo": "\ud83d\udfe4",
+        "industry": "HR Tech / AI",
+        "id": 33,
+        "revenue": "$193M",
+        "location": "New York, NY",
+        "stack": [
+            "Vue",
+            "PHP",
+            "DigitalOcean"
+        ],
+        "size": "Large",
+        "founded": 2012,
+        "employees": 718,
+        "growth": "+16%",
+        "contact": {
+            "email": "partnerships@horizondynamics.com",
+            "phone": "+1 (489) 177-2717",
+            "website": "www.horizondynamics.com"
+        },
+        "projects": [
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            }
+        ]
+    },
+    {
+        "name": "ApexSolutions",
+        "logo": "\ud83c\udfe0",
+        "industry": "E-Commerce",
+        "id": 34,
+        "revenue": "$178M",
+        "location": "Washington, DC",
+        "stack": [
+            "Vue",
+            "Go",
+            "GCP"
+        ],
+        "size": "Large",
+        "founded": 2019,
+        "employees": 319,
+        "growth": "+11%",
+        "contact": {
+            "email": "partnerships@apexsolutions.com",
+            "phone": "+1 (445) 402-9202",
+            "website": "www.apexsolutions.com"
+        },
+        "projects": [
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            },
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "QuantumNetworks",
+        "logo": "\ud83d\ude97",
+        "industry": "Logistics Tech",
+        "id": 35,
+        "revenue": "$32M",
+        "location": "Austin, TX",
+        "stack": [
+            "Vue",
+            "Go",
+            "GCP"
+        ],
+        "size": "Mid",
+        "founded": 2020,
+        "employees": 289,
+        "growth": "+56%",
+        "contact": {
+            "email": "partnerships@quantumnetworks.com",
+            "phone": "+1 (216) 912-5419",
+            "website": "www.quantumnetworks.com"
+        },
+        "projects": [
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            },
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "ZenithGroup",
+        "logo": "\ud83c\udf3f",
+        "industry": "Manufacturing Tech",
+        "id": 36,
+        "revenue": "$224M",
+        "location": "Boston, MA",
+        "stack": [
+            "React",
+            "C++",
+            "Azure"
+        ],
+        "size": "Large",
+        "founded": 2019,
+        "employees": 515,
+        "growth": "+89%",
+        "contact": {
+            "email": "partnerships@zenithgroup.com",
+            "phone": "+1 (643) 649-7720",
+            "website": "www.zenithgroup.com"
+        },
+        "projects": [
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "GlobalSolutions",
+        "logo": "\u26aa",
+        "industry": "Manufacturing Tech",
+        "id": 37,
+        "revenue": "$196M",
+        "location": "Washington, DC",
+        "stack": [
+            "Vue",
+            "PHP",
+            "DigitalOcean"
+        ],
+        "size": "Large",
+        "founded": 2012,
+        "employees": 393,
+        "growth": "+139%",
+        "contact": {
+            "email": "partnerships@globalsolutions.com",
+            "phone": "+1 (469) 880-7102",
+            "website": "www.globalsolutions.com"
+        },
+        "projects": [
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            }
+        ]
+    },
+    {
+        "name": "StreamGroup",
+        "logo": "\ud83e\udd16",
+        "industry": "Logistics Tech",
+        "id": 38,
+        "revenue": "$93M",
+        "location": "New York, NY",
+        "stack": [
+            "Angular",
+            "Rust",
+            "Azure"
+        ],
+        "size": "Mid",
+        "founded": 2015,
+        "employees": 207,
+        "growth": "+29%",
+        "contact": {
+            "email": "partnerships@streamgroup.com",
+            "phone": "+1 (903) 345-5738",
+            "website": "www.streamgroup.com"
+        },
+        "projects": [
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            },
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "GlobalPartners",
+        "logo": "\ud83d\udc9a",
+        "industry": "Data Privacy",
+        "id": 39,
+        "revenue": "$187M",
+        "location": "New York, NY",
+        "stack": [
+            "React",
+            "Java",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2014,
+        "employees": 993,
+        "growth": "+72%",
+        "contact": {
+            "email": "partnerships@globalpartners.com",
+            "phone": "+1 (951) 113-1572",
+            "website": "www.globalpartners.com"
+        },
+        "projects": [
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            },
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            }
+        ]
+    },
+    {
+        "name": "VanguardSolutions",
+        "logo": "\u2708\ufe0f",
+        "industry": "Cloud Infra",
+        "id": 40,
+        "revenue": "$118M",
+        "location": "San Diego, CA",
+        "stack": [
+            "React",
+            "Go",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2019,
+        "employees": 961,
+        "growth": "+31%",
+        "contact": {
+            "email": "partnerships@vanguardsolutions.com",
+            "phone": "+1 (412) 719-9661",
+            "website": "www.vanguardsolutions.com"
+        },
+        "projects": [
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            },
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "NovaNetworks",
+        "logo": "\ud83c\udfe0",
+        "industry": "MediaTech",
+        "id": 41,
+        "revenue": "$97M",
+        "location": "Los Angeles, CA",
+        "stack": [
+            "React",
+            "Python",
+            "AWS"
+        ],
+        "size": "Mid",
+        "founded": 2015,
+        "employees": 207,
+        "growth": "+28%",
+        "contact": {
+            "email": "partnerships@novanetworks.com",
+            "phone": "+1 (645) 219-6446",
+            "website": "www.novanetworks.com"
+        },
+        "projects": [
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            }
+        ]
+    },
+    {
+        "name": "ApexTechnologies",
+        "logo": "\u2708\ufe0f",
+        "industry": "AutoTech / AI",
+        "id": 42,
+        "revenue": "$10M",
+        "location": "Dallas, TX",
+        "stack": [
+            "Vue",
+            "PHP",
+            "DigitalOcean"
+        ],
+        "size": "Small",
+        "founded": 2022,
+        "employees": 85,
+        "growth": "+102%",
+        "contact": {
+            "email": "partnerships@apextechnologies.com",
+            "phone": "+1 (889) 118-4690",
+            "website": "www.apextechnologies.com"
+        },
+        "projects": [
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            }
+        ]
+    },
+    {
+        "name": "GlobalSolutions",
+        "logo": "\ud83d\udfe0",
+        "industry": "AutoTech / AI",
+        "id": 43,
+        "revenue": "$165M",
+        "location": "Boston, MA",
+        "stack": [
+            "React",
+            "Java",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2013,
+        "employees": 308,
+        "growth": "+45%",
+        "contact": {
+            "email": "partnerships@globalsolutions.com",
+            "phone": "+1 (431) 635-5941",
+            "website": "www.globalsolutions.com"
+        },
+        "projects": [
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            },
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            },
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            }
+        ]
+    },
+    {
+        "name": "NovaLabs",
+        "logo": "\ud83c\udf3f",
+        "industry": "PropTech",
+        "id": 44,
+        "revenue": "$193M",
+        "location": "Denver, CO",
+        "stack": [
+            "Vue",
+            "Python",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2022,
+        "employees": 712,
+        "growth": "+81%",
+        "contact": {
+            "email": "partnerships@novalabs.com",
+            "phone": "+1 (837) 215-7525",
+            "website": "www.novalabs.com"
+        },
+        "projects": [
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            }
+        ]
+    },
+    {
+        "name": "ApexSystems",
+        "logo": "\ud83d\udfe0",
+        "industry": "CleanTech",
+        "id": 45,
+        "revenue": "$27M",
+        "location": "Washington, DC",
+        "stack": [
+            "React",
+            "Scala",
+            "GCP"
+        ],
+        "size": "Small",
+        "founded": 2021,
+        "employees": 20,
+        "growth": "+67%",
+        "contact": {
+            "email": "partnerships@apexsystems.com",
+            "phone": "+1 (565) 781-4610",
+            "website": "www.apexsystems.com"
+        },
+        "projects": [
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            },
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "QuantumGroup",
+        "logo": "\ud83e\udd16",
+        "industry": "EdTech",
+        "id": 46,
+        "revenue": "$194M",
+        "location": "Los Angeles, CA",
+        "stack": [
+            "React",
+            "C++",
+            "Azure"
+        ],
+        "size": "Large",
+        "founded": 2012,
+        "employees": 981,
+        "growth": "+120%",
+        "contact": {
+            "email": "partnerships@quantumgroup.com",
+            "phone": "+1 (810) 465-7052",
+            "website": "www.quantumgroup.com"
+        },
+        "projects": [
+            {
+                "name": "AI Predictive System",
+                "desc": "Implemented a modular ML model generating $2M ARR.",
+                "status": "Completed 2023"
+            }
+        ]
+    },
+    {
+        "name": "QuantumDynamics",
+        "logo": "\ud83d\ude97",
+        "industry": "RetailTech",
+        "id": 47,
+        "revenue": "$161M",
+        "location": "Detroit, MI",
+        "stack": [
+            "Vue",
+            "Go",
+            "GCP"
+        ],
+        "size": "Large",
+        "founded": 2017,
+        "employees": 608,
+        "growth": "+71%",
+        "contact": {
+            "email": "partnerships@quantumdynamics.com",
+            "phone": "+1 (267) 257-1379",
+            "website": "www.quantumdynamics.com"
+        },
+        "projects": [
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "NovaGroup",
+        "logo": "\u2697\ufe0f",
+        "industry": "Cybersecurity",
+        "id": 48,
+        "revenue": "$207M",
+        "location": "Dallas, TX",
+        "stack": [
+            "React",
+            "Scala",
+            "GCP"
+        ],
+        "size": "Large",
+        "founded": 2012,
+        "employees": 552,
+        "growth": "+57%",
+        "contact": {
+            "email": "partnerships@novagroup.com",
+            "phone": "+1 (647) 163-1299",
+            "website": "www.novagroup.com"
+        },
+        "projects": [
+            {
+                "name": "Automated Cloud Sync",
+                "desc": "Enterprise cloud synchronization infrastructure.",
+                "status": "In Development"
+            },
+            {
+                "name": "ESG Tracking Dashboard",
+                "desc": "Sustainability tracking for corporate compliance.",
+                "status": "Live 2024"
+            },
+            {
+                "name": "Global Marketplace V2",
+                "desc": "Scalable web platform handling 500k daily txns.",
+                "status": "Live 2024"
+            }
+        ]
+    },
+    {
+        "name": "NovaDynamics",
+        "logo": "\ud83d\ude97",
+        "industry": "RetailTech",
+        "id": 49,
+        "revenue": "$136M",
+        "location": "Nashville, TN",
+        "stack": [
+            "Vue",
+            "Go",
+            "GCP"
+        ],
+        "size": "Large",
+        "founded": 2019,
+        "employees": 989,
+        "growth": "+30%",
+        "contact": {
+            "email": "partnerships@novadynamics.com",
+            "phone": "+1 (951) 603-1136",
+            "website": "www.novadynamics.com"
+        },
+        "projects": [
+            {
+                "name": "Vision AI Camera API",
+                "desc": "Deep learning camera API for defect detection.",
+                "status": "Completed 2022"
+            },
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            }
+        ]
+    },
+    {
+        "name": "VanguardTechnologies",
+        "logo": "\u2697\ufe0f",
+        "industry": "RetailTech",
+        "id": 50,
+        "revenue": "$156M",
+        "location": "New York, NY",
+        "stack": [
+            "React",
+            "Java",
+            "AWS"
+        ],
+        "size": "Large",
+        "founded": 2016,
+        "employees": 916,
+        "growth": "+107%",
+        "contact": {
+            "email": "partnerships@vanguardtechnologies.com",
+            "phone": "+1 (419) 934-6666",
+            "website": "www.vanguardtechnologies.com"
+        },
+        "projects": [
+            {
+                "name": "B2B Payment Gateway",
+                "desc": "Instant crypto/fiat B2B settlement layer.",
+                "status": "Live 2023"
+            },
+            {
+                "name": "Decentralized KYC",
+                "desc": "Blockchain identity verification service.",
+                "status": "Beta"
+            }
+        ]
+    }
+]

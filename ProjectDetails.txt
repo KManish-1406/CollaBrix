@@ -1,0 +1,102 @@
+Collabrix – AI‑Powered Business Partnership Platform
+===================================================
+
+Problem Statement
+-----------------
+Businesses, especially SMEs and fast‑growing startups, face significant challenges in identifying suitable strategic partners. Fragmented market data, time‑consuming manual research, and high risk of mismatched collaborations lead to prolonged partnership cycles, wasted resources, and missed growth opportunities. There is a critical need for a data‑driven, AI‑powered solution that automates partner discovery, evaluates compatibility, and predicts ROI, thereby accelerating partnership formation and reducing risk.
+
+Collabrix aims to solve this by providing an AI‑driven matchmaking platform that instantly evaluates compatibility, predicts ROI, and surfaces the most promising partners from a curated B2B dataset.
+
+Workflow Overview
+-----------------
+1. **User Input** – The user fills a simple form (industry, company size, risk tolerance, budget, goals).
+2. **Backend Matching Engine** – A Python FastAPI service runs a custom scoring algorithm that considers:
+   - Technical Fit (technology stack overlap)
+   - Market Synergy (industry complementarity)
+   - Financial Alignment (revenue, growth, size)
+   - Risk Profile (size vs. risk tolerance)
+   - Predictive ROI modeling (derived from scoring heuristics)
+3. **Explainable AI Insights** – For each match the engine generates a short natural‑language explanation of why the partner is a good fit.
+4. **Frontend Display** – The React/Vite UI shows a ranked list of partners with score rings, compatibility bars, and a “Watch Demo” video.
+5. **Detailed View** – Clicking a partner opens a modal with the company’s portfolio, recent projects, and contact details (email, phone, website) plus an “Initiate Collaboration” button.
+6. **Iterative Refinement** – Users can adjust criteria and re‑run the match instantly.
+
+Advantages
+----------
+- **Speed** – Matches are generated in seconds, eliminating weeks of manual research.
+- **Data‑Driven** – Scoring uses real‑world metrics (growth, revenue, tech stack) rather than intuition.
+- **Explainability** – Users see why a match is suggested, building trust.
+- **Scalable Synthetic Dataset** – No external API limits; the platform works offline and is hackathon‑ready.
+- **Modern UI** – Glass‑morphism, dynamic animations, and responsive design create a premium feel.
+
+Disadvantages / Limitations
+---------------------------
+- **Synthetic Data** – The current demo uses generated company data; real‑world deployment would need a reliable data source (Crunchbase, Apollo, etc.).
+- **Heuristic Scoring** – The algorithm is rule‑based; more sophisticated ML models would improve accuracy.
+- **No Real Email Integration** – The “Initiate Collaboration” button currently shows a UI notification; integrating with Outlook/Gmail would require additional backend work.
+- **Single‑User Demo** – Multi‑tenant authentication and role‑based access are not yet implemented.
+
+Use Cases
+---------
+1. **Startup Seeking Strategic Investor** – Quickly find investors whose portfolio aligns with the startup’s tech stack and market.
+2. **Enterprise Looking for Technology Partners** – Identify niche vendors that complement existing products.
+3. **Consultancy Matching Clients** – Suggest partnership opportunities for clients based on industry and growth goals.
+4. **M&A Deal Sourcing** – Surface acquisition targets with high synergy scores.
+5. **Hackathon Pitch** – Demonstrate AI‑driven matchmaking in a live demo to judges.
+
+Real‑Life Capabilities
+----------------------
+- **Instant Partner Discovery** – From a few clicks, obtain a ranked list of 12‑15 partners with a compatibility score (0‑99).
+- **ROI Forecast** – Each match includes a projected ROI percentage and success probability.
+- **Portfolio Exploration** – View a partner’s recent projects, technology stack, and contact information.
+- **Explainable Recommendations** – Natural‑language insights explain the scoring rationale.
+- **Video Demo Integration** – A “Watch Demo” modal showcases a pitch video directly on the landing page.
+
+Future Enhancements (Roadmap)
+-----------------------------
+- Connect to live data sources (Crunchbase, Clearbit) for up‑to‑date company information.
+- Replace heuristic scoring with a trained ML model (e.g., gradient boosting) using historical partnership outcomes.
+- Add user authentication, saved searches, and collaboration request tracking.
+- Implement email/SMS outreach integration for the “Initiate Collaboration” action.
+- Expand analytics dashboards (trend graphs, partnership success metrics).
+
+Conclusion
+----------
+Collabrix transforms the cumbersome process of finding business partners into a fast, data‑driven, and visually compelling experience. It showcases the power of AI‑enhanced decision making while remaining lightweight enough for a hackathon prototype, and it provides a solid foundation for a production‑ready B2B matchmaking platform.
+Datasets Used
+----------------
+- **companies.json** – Synthetic dataset of ~50 realistic companies generated by `generate_data.py`. Each record contains:
+  - `id`, `name`, `logo`, `industry`, `size` (Small/Medium/Large), `revenue`, `growth`, `location`, `stack` (list of techs), `contact` (email, phone, website), and a list of recent `projects`.
+- **compatibility.json** – Pre‑computed compatibility scores for quick fallback (used only for the legacy endpoint).
+- **history.json** – Sample partnership history records for the Insights page.
+- **insights.json** – Static data for radar and bar chart visualisations.
+
+Algorithms & Scoring Logic
+--------------------------
+The core matching engine lives in `backend/matcher.py` and follows these steps:
+1. **Hash‑based Baseline** – Generates a deterministic base score (50‑65) using an MD5 hash of the company name combined with the user criteria. This ensures unique scores and prevents ties.
+2. **Industry Matching** – Adds 10‑20 points if the company’s industry contains the user‑specified industry keyword.
+3. **Size Alignment** – Adds 8 points when the company size matches the user’s desired size.
+4. **Growth Factor** – Scales the company’s growth percentage (0‑150%) to a 0‑12 point contribution.
+5. **Technical Fit** – Checks overlap between the user’s preferred tech stack (if any) and the company’s `stack`; each overlap adds a small boost.
+6. **Risk Adjustment** – Aligns the company’s inferred risk level (derived from size) with the user’s risk tolerance, adding 5 points for a match.
+7. **Predictive ROI** – Simulates ROI as a function of the final score and growth, capped at 95%.
+8. **Explainable Insights** – Generates a short natural‑language paragraph summarising why the company scored highly (industry fit, growth, tech stack, risk profile).
+
+Data Flow Diagram (High‑Level)
+-------------------------------
+```
+User UI (React) --> API Service (api.js) --> FastAPI Backend (/api/match)
+    ^                                         |
+    |                                         v
+   Form Input --------------------> matcher.py (scoring & insights)
+    |                                         |
+    v                                         v
+  Results JSON <------------------- Companies JSON (synthetic data)
+```
+1. The frontend sends a POST request with the user’s criteria.
+2. FastAPI receives the request, loads `companies.json` and runs `matcher.match_companies`.
+3. The matcher returns a list of enriched company objects (score, ROI, insights).
+4. The frontend renders the list; clicking a card opens `CompanyModal` which displays the `contact` and `projects` fields directly from the same JSON payload.
+
+These additions complete the documentation of the data sources, the algorithmic approach, and the end‑to‑end data flow.
